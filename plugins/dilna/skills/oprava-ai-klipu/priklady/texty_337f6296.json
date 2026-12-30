@@ -1,0 +1,417 @@
+{
+ "poznamka": "Souřadnice ve snímku 0. Text příspěvku a komentář = ukázkový návrh.",
+ "prvky": [
+  {
+   "jmeno": "jmeno",
+   "smazat": [
+    414,
+    27,
+    582,
+    50
+   ],
+   "radky": [
+    {
+     "x": 416.75,
+     "y": 45.5,
+     "segmenty": [
+      {
+       "text": "Radomíra Harantová",
+       "font": "SB",
+       "size": 17.25,
+       "sigma": 0.6,
+       "fg": [
+        17,
+        17,
+        17
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "datum",
+   "smazat": [
+    414,
+    55,
+    514,
+    74
+   ],
+   "radky": [
+    {
+     "x": 416.5,
+     "y": 68.5,
+     "segmenty": [
+      {
+       "text": "19. října v 13:18",
+       "font": "REG",
+       "size": 14.75,
+       "sigma": 0.6,
+       "fg": [
+        95,
+        97,
+        97
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "prispevek",
+   "smazat": [
+    360,
+    85,
+    900,
+    130
+   ],
+   "radky": [
+    {
+     "x": 363.5,
+     "y": 101.25,
+     "segmenty": [
+      {
+       "font": "REG",
+       "size": 16.75,
+       "sigma": 0.6,
+       "fg": [
+        40,
+        42,
+        43
+       ],
+       "text": "Nová 3D reklama ve městě. Stála jsem pod ní a chvíli fakt čekala, že ten"
+      }
+     ]
+    },
+    {
+     "x": 363.5,
+     "y": 124.0,
+     "segmenty": [
+      {
+       "font": "REG",
+       "size": 16.75,
+       "sigma": 0.6,
+       "fg": [
+        40,
+        42,
+        43
+       ],
+       "text": "komár vyletí ven"
+      },
+      {
+       "emoji_z": [
+        830,
+        617,
+        849,
+        638
+       ],
+       "pozadi_z": [
+        239,
+        236,
+        235
+       ],
+       "meritko": 1.175,
+       "dy_horni": -13.75,
+       "mezera": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "reakce",
+   "smazat": [
+    415,
+    487,
+    452,
+    506
+   ],
+   "radky": [
+    {
+     "x": 417.0,
+     "y": 500.5,
+     "segmenty": [
+      {
+       "text": "12 tis.",
+       "font": "REG",
+       "size": 14.75,
+       "sigma": 0.6,
+       "fg": [
+        101,
+        102,
+        101
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "pocty",
+   "smazat": [
+    729,
+    486,
+    910,
+    507
+   ],
+   "radky": [
+    {
+     "x_vpravo": 905.5,
+     "y": 500.5,
+     "segmenty": [
+      {
+       "text": "13 komentářů  273 sdílení",
+       "font": "REG",
+       "size": 14.75,
+       "sigma": 0.6,
+       "fg": [
+        101,
+        102,
+        101
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "tlac1",
+   "smazat": [
+    423,
+    526,
+    499,
+    549
+   ],
+   "radky": [
+    {
+     "x": 426.0,
+     "y": 542.25,
+     "segmenty": [
+      {
+       "text": "To se mi líbí",
+       "font": "SB",
+       "size": 15.0,
+       "sigma": 0.6,
+       "fg": [
+        98,
+        91,
+        90
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "tlac2",
+   "smazat": [
+    589,
+    526,
+    665,
+    549
+   ],
+   "radky": [
+    {
+     "x": 591.75,
+     "y": 542.25,
+     "segmenty": [
+      {
+       "text": "Komentovat",
+       "font": "SB",
+       "size": 15.0,
+       "sigma": 0.6,
+       "fg": [
+        98,
+        91,
+        90
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "tlac3",
+   "smazat": [
+    750,
+    526,
+    831,
+    549
+   ],
+   "radky": [
+    {
+     "x": 753.25,
+     "y": 542.25,
+     "segmenty": [
+      {
+       "text": "Sdílet",
+       "font": "SB",
+       "size": 15.0,
+       "sigma": 0.6,
+       "fg": [
+        98,
+        91,
+        90
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "razeni",
+   "smazat": [
+    799,
+    563,
+    890,
+    584
+   ],
+   "radky": [
+    {
+     "x_vpravo": 887.5,
+     "y": 578.75,
+     "segmenty": [
+      {
+       "text": "Nejrelevantnější",
+       "font": "SB",
+       "size": 14.25,
+       "sigma": 0.6,
+       "fg": [
+        88,
+        89,
+        88
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "koment",
+   "smazat": [
+    408,
+    616,
+    828,
+    638
+   ],
+   "presun": [
+    {
+     "z": [
+      827,
+      617,
+      870,
+      638
+     ],
+     "mezera": 5
+    }
+   ],
+   "radky": [
+    {
+     "x": 412.25,
+     "y": 630.75,
+     "segmenty": [
+      {
+       "text": "Vypadá to fakt reálně! Kdo to dělal?",
+       "font": "REG",
+       "size": 14.25,
+       "sigma": 0.6,
+       "fg": [
+        27,
+        25,
+        19
+       ]
+      }
+     ]
+    }
+   ],
+   "bublina": {
+    "box": [
+     401,
+     591,
+     882,
+     644
+    ],
+    "r": 17,
+    "barva": [
+     239,
+     236,
+     235
+    ],
+    "karta": [
+     252,
+     252,
+     252
+    ],
+    "jmeno": [
+     410,
+     598,
+     526,
+     617
+    ],
+    "odznak": [
+     843,
+     631,
+     888,
+     659
+    ],
+    "okraj_vpravo": 13
+   }
+  },
+  {
+   "jmeno": "akce",
+   "smazat": [
+    409,
+    643,
+    568,
+    662
+   ],
+   "radky": [
+    {
+     "x": 413.5,
+     "y": 656.75,
+     "segmenty": [
+      {
+       "text": "To se mi líbí · Odpovědět · 3 h",
+       "font": "SB",
+       "size": 12.75,
+       "sigma": 0.5,
+       "fg": [
+        85,
+        83,
+        82
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "jmeno": "pole",
+   "smazat": [
+    408,
+    677,
+    545,
+    698
+   ],
+   "radky": [
+    {
+     "x": 411.75,
+     "y": 691.75,
+     "segmenty": [
+      {
+       "text": "Napište komentář…",
+       "font": "REG",
+       "size": 14.5,
+       "sigma": 0.6,
+       "fg": [
+        102,
+        99,
+        96
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

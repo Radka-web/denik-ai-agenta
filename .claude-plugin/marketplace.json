@@ -1,0 +1,14 @@
+{
+  "name": "denik-ai-agenta",
+  "description": "Skilly z dílny kanálu Deník AI agenta",
+  "owner": {
+    "name": "Radomíra Harantová"
+  },
+  "plugins": [
+    {
+      "name": "dilna",
+      "source": "./plugins/dilna",
+      "description": "Výroba videí s AI agenty (shorty, střih záznamu, oprava AI klipu), přepis schůzek a kontrola hotové práce"
+    }
+  ]
+}

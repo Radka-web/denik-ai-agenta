@@ -1,0 +1,13 @@
+Use the provided image as the exact first frame. In a single continuous shot, no scene cuts, 10 seconds.
+
+Locked-off static camera on a tripod: the camera does not move, pan, tilt or zoom at all. The Facebook post and the light gray page stay perfectly still, flat and sharp in exactly the same position for the whole video.
+
+The image shows a Facebook post on a light gray page. The photo inside the post shows a city street with a large billboard and a tall glass skyscraper behind it. A small mosquito is flying on the billboard screen.
+
+The mosquito on the billboard grows bigger as it flies toward the viewer, breaks out of the billboard screen and out of the photo frame like a 3D anamorphic billboard illusion. In the last seconds its long legs and translucent wings extend over the Facebook post and the light gray page, casting soft shadows on them. The glass skyscraper stays visible behind the billboard for the whole video.
+
+All text stays exactly as in the image, in Czech:
+"Radomíra Harantová", "19. října v 13:18", "Nová 3D reklama ve městě. Stála jsem pod ní a chvíli fakt čekala, že ten komár vyletí ven", "12 tis.", "13 komentářů", "273 sdílení", "To se mi líbí", "Komentovat", "Sdílet", "Nejrelevantnější", "Jan Novák", "Vypadá to fakt reálně! Kdo to dělal?", "Odpovědět", "Napište komentář…".
+Do not change, add or animate any text.
+
+Sound design: realistic high-pitched mosquito buzzing that gets louder as it comes closer, faint city ambience. No music. No dialogue.

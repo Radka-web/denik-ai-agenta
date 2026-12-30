@@ -1,0 +1,9 @@
+{
+  "name": "dilna",
+  "description": "Výroba videí s AI agenty (shorty, střih záznamu, oprava AI klipu), přepis schůzek a kontrola hotové práce",
+  "version": "0.1.0",
+  "author": {
+    "name": "Radomíra Harantová"
+  },
+  "license": "MIT"
+}
